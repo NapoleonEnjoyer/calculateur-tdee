@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-25T15:35:28.180Z",
+  "generatedAt": "2026-08-25T15:40:54.236Z",
   "queue": 420,
   "players": {
     "corentin": {
@@ -1763,7 +1763,13 @@
     "mehdi": {
       "riotId": "KYLΙAN MBAPPÉ#EUW",
       "name": "Mehdi",
-      "rank": null,
+      "rank": {
+        "tier": "GOLD",
+        "division": "II",
+        "lp": 51,
+        "wins": 8,
+        "losses": 7
+      },
       "matches": [
         {
           "id": "EUW1_7951204872",

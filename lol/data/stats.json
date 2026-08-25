@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-08-25T15:40:54.236Z",
+  "generatedAt": "2026-08-25T15:45:02.749Z",
   "queue": 420,
   "players": {
     "corentin": {
       "riotId": "No Trick Poney#LFT",
       "name": "Corentin",
-      "rank": null,
+      "rank": {
+        "tier": "PLATINUM",
+        "division": "I",
+        "lp": 41,
+        "wins": 37,
+        "losses": 38
+      },
       "matches": [
         {
           "id": "EUW1_7955212663",

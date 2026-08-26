@@ -1,17 +1,11 @@
 {
-  "generatedAt": "2026-08-25T15:45:02.749Z",
+  "generatedAt": "2026-08-26T04:10:26.109Z",
   "queue": 420,
   "players": {
     "corentin": {
       "riotId": "No Trick Poney#LFT",
       "name": "Corentin",
-      "rank": {
-        "tier": "PLATINUM",
-        "division": "I",
-        "lp": 41,
-        "wins": 37,
-        "losses": 38
-      },
+      "rank": null,
       "matches": [
         {
           "id": "EUW1_7955212663",
@@ -1769,13 +1763,7 @@
     "mehdi": {
       "riotId": "KYLΙAN MBAPPÉ#EUW",
       "name": "Mehdi",
-      "rank": {
-        "tier": "GOLD",
-        "division": "II",
-        "lp": 51,
-        "wins": 8,
-        "losses": 7
-      },
+      "rank": null,
       "matches": [
         {
           "id": "EUW1_7951204872",
